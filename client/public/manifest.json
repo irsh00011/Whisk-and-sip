@@ -1,0 +1,23 @@
+{
+  "name": "Whisk & Sip Cafe",
+  "short_name": "Whisk & Sip",
+  "description": "24/7 art-and-dine cafe in Thoraipakkam, Chennai.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffcf6",
+  "theme_color": "#f6c928",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/images/logo-reference.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Book your dining", "url": "/#book" },
+    { "name": "Food", "url": "/#food" },
+    { "name": "Contact", "url": "/#contact" }
+  ]
+}
